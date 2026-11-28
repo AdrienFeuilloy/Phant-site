@@ -2,21 +2,20 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PhantStudio – Site en travaux</title>
 <meta name="description" content="PhantStudio, studio créatif d’Adrien Feuilloy : illustration, identité graphique, faire-parts, 2D, 3D, animation et web. Du sur-mesure, sans template.">
 <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&family=Changa:wght@700&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/changa-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/polices.css">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <header>
   <a class="logo" href="#/" aria-label="PhantStudio – accueil"><img id="logo" alt="PhantStudio" width="300" height="64"></a>
-  <nav aria-label="Navigation"><a href="#/contact" data-n="contact">Contact.</a></nav>
 </header>
 <main id="app"></main>
 <footer>© 2026 PhantStudio. Tous droits réservés. · <a href="#/mentions-legales">Mentions légales</a></footer>

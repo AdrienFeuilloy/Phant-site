@@ -2,7 +2,7 @@
 
 Site de PhantStudio, studio créatif d'Adrien Feuilloy : illustration, identité graphique, faire-parts, 2D, 3D, animation et web.
 
-**Version publique « en travaux »** : seul l’accueil (console Switch sur ordinateur, Game Boy sur mobile) avec un message d’attente, la page Contact et les mentions légales sont en ligne. Le site complet est préparé à part.
+**Version publique « en travaux »** : seul l’accueil (console Switch sur ordinateur, Game Boy sur mobile) avec un message d’attente, et les mentions légales sont en ligne. Aucune donnée collectée, aucun service extérieur. Le site complet est préparé à part.
 
 Site statique : HTML, CSS et JavaScript, sans outil de compilation. Il s'ouvre directement dans un navigateur.
 
@@ -11,9 +11,10 @@ Site statique : HTML, CSS et JavaScript, sans outil de compilation. Il s'ouvre d
 |---|---|
 | `index.html` | Page unique : en-tête, menu, pied de page |
 | `css/style.css` | Tous les styles |
-| `js/app.js` | Les pages (accueil en travaux, contact, mentions légales) et la navigation |
+| `js/app.js` | Les pages (accueil en travaux, mentions légales) et la navigation |
 | `js/assets.js` | Liste des images utilisées par le site |
 | `assets/img/` | Images allégées (SVG, WebP, PNG) |
+| `assets/fonts/` | Polices Changa et Commissioner hébergées sur le site (licence SIL OFL) |
 | `404.html` | Renvoie vers la page « introuvable » du site |
 | `robots.txt`, `.nojekyll` | Réglages pour les moteurs de recherche et GitHub Pages |
 
