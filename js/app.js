@@ -53,7 +53,7 @@ function legal(){
   <p>PhantStudio, nom commercial d’Adrien Feuilloy, entrepreneur individuel (EI, micro-entreprise)<br>
   SIRET : 830 808 960 00033<br>
   Adresse : 10A rue du Château d’Eau, 90360 Petitefontaine, France<br>
-  Téléphone : <a href="tel:+33651324292">06 51 32 42 92</a><br>
+  Téléphone : <a href="tel:+33651324392">06 51 32 43 92</a><br>
   E-mail : <a href="mailto:phantdrawing@gmail.com">phantdrawing@gmail.com</a><br>
   Directeur de la publication : Adrien Feuilloy</p>
   <h2>Hébergement</h2>
